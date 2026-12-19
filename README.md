@@ -8,20 +8,18 @@
 
 **Desenvolvedor Full-Stack** no Grupo Excelência e **bacharel em Ciência da Computação** pela Universidade Veiga de Almeida.
 
-> 🇺🇸 *Full-Stack Developer from Rio de Janeiro, Brazil, with a B.Sc. in Computer Science. I build internal systems for finance, auditing and recruiting with Python, FastAPI, React and TypeScript. Open to remote opportunities with international teams.*
+> 🇺🇸 *Full-Stack Developer from Rio de Janeiro, Brazil, with a B.Sc. in Computer Science. I build web applications and APIs with Python, FastAPI, React and TypeScript. Open to remote opportunities with international teams.*
 
 ---
 
 ### 🚀 Sobre Mim
 
-Comecei como estagiário e, em 5 meses, fui promovido a **Desenvolvedor Full-Stack**. Hoje desenvolvo sistemas internos para **finanças, compras, auditoria e recrutamento**, transformando regras de negócio em fluxos digitais seguros e rastreáveis, que tiram trabalho manual das equipes.
+Comecei como estagiário e, em 5 meses, fui promovido a **Desenvolvedor Full-Stack**. Gosto de transformar regras de negócio em sistemas seguros, rastreáveis e fáceis de usar, do banco de dados à interface.
 
 - ⚙️ **Back-end:** Python, FastAPI, SQLAlchemy e MySQL
 - 🖥️ **Front-end:** React, TypeScript e Vite
 - 🚀 **Deploy e versionamento:** Docker, Railway e Git/GitHub
 - 🧠 **IA e dados:** scikit-learn, PLN, Pandas e automação com Selenium e BeautifulSoup
-
-No trabalho, já coloquei em produção funcionalidades de recrutamento (distribuição de candidatos por vaga e painel de consumo de IA), um **sistema de cotação feito de ponta a ponta** e sistemas financeiros com validação, conciliação, auditoria e integração com ERP.
 
 ---
 
@@ -71,8 +69,6 @@ No trabalho, já coloquei em produção funcionalidades de recrutamento (distrib
   - **Tecnologias:** PHP, MySQL, JavaScript, CSS3.
   - **[Ver Repositório](https://github.com/LuineDEV/site-advocacia.php)**
 </details>
-
-> 💼 Os sistemas que desenvolvo no trabalho (Cotação, ReportEX, Vales e Extras) são privados, mas estão descritos no meu [LinkedIn](https://www.linkedin.com/in/luis-felipe-costa-pedro).
 
 ---
 
