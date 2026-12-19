@@ -3,38 +3,46 @@
 <p align="left">
   <a href="mailto:inlusive22@gmail.com"><img src="https://img.shields.io/badge/-Email-D14836?style=flat-square&logo=Gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.linkedin.com/in/luis-felipe-costa-pedro" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://luisfelipe-dev.netlify.app/" target="_blank"><img src="https://img.shields.io/badge/-Portf%C3%B3lio-111827?style=flat-square&logo=netlify&logoColor=white" alt="Portfólio"></a>
 </p>
+
+**Desenvolvedor Full-Stack** no Grupo Excelência e **bacharel em Ciência da Computação** pela Universidade Veiga de Almeida.
+
+> 🇺🇸 *Full-Stack Developer from Rio de Janeiro, Brazil, with a B.Sc. in Computer Science. I build internal systems for finance, auditing and recruiting with Python, FastAPI, React and TypeScript. Open to remote opportunities with international teams.*
 
 ---
 
 ### 🚀 Sobre Mim
 
-Sou estudante do **7º período de Ciência da Computação** e Desenvolvedor de Software apaixonado por resolver problemas reais. Meu foco atual é construir soluções robustas e escaláveis, unindo o poder do **Python** com tecnologias web modernas.
+Comecei como estagiário e, em 5 meses, fui promovido a **Desenvolvedor Full-Stack**. Hoje desenvolvo sistemas internos para **finanças, compras, auditoria e recrutamento**, transformando regras de negócio em fluxos digitais seguros e rastreáveis, que tiram trabalho manual das equipes.
 
-Tenho uma base sólida no desenvolvimento de back-ends com **FastAPI** e na orquestração de ambientes com **Docker**. Minha versatilidade me permite transitar entre o desenvolvimento de aplicações Desktop (com **Eel**), interfaces web responsivas com **React** e lógica de servidor dinâmica.
+- ⚙️ **Back-end:** Python, FastAPI, SQLAlchemy e MySQL
+- 🖥️ **Front-end:** React, TypeScript e Vite
+- 🚀 **Deploy e versionamento:** Docker, Railway e Git/GitHub
+- 🧠 **IA e dados:** scikit-learn, PLN, Pandas e automação com Selenium e BeautifulSoup
 
-Atualmente, estou expandindo meus horizontes explorando a integração de **Inteligência Artificial** em aplicações web e mergulhando no mundo de **Sistemas Embarcados (IoT)** e **DevOps**. Busco oportunidades onde eu possa aplicar esse conhecimento híbrido e crescer tecnicamente.
+No trabalho, já coloquei em produção funcionalidades de recrutamento (distribuição de candidatos por vaga e painel de consumo de IA), um **sistema de cotação feito de ponta a ponta** e sistemas financeiros com validação, conciliação, auditoria e integração com ERP.
 
 ---
 
 ### 🌟 Projetos em Destaque
 
 <details open>
-  <summary><strong>🧠 Classificador de Emails Inteligente - (Python, AI)</strong></summary>
-  
-  - **Descrição:** Solução desenvolvida para um desafio técnico de estágio. Trata-se de uma aplicação que utiliza Inteligência Artificial para analisar o conteúdo de e-mails e classificá-los automaticamente como "Produtivo" ou "Improdutivo", além de sugerir ações baseadas no contexto.
-  - **Destaque:** Uso de IA para processamento de linguagem natural e automação de triagem.
-  - **Tecnologias:** Python, Integração com IA, Web Framework.
-  - **[Ver Repositório](https://github.com/LuineDEV/DesafioAutoU)**
+  <summary><strong>📬 Mail Desk – Classificação de e-mails com Machine Learning (TCC)</strong></summary>
+
+  - **Descrição:** Meu Trabalho de Conclusão de Curso. Aplicativo desktop que organiza a caixa de entrada classificando e-mails **localmente**, sem enviar nada para a nuvem, nas categorias Urgente, Trabalho e Pessoal.
+  - **Funcionalidades:** Importação por CSV ou IMAP, explicação de cada previsão, revisão manual da categoria e retreinamento do modelo com os rótulos revisados.
+  - **Tecnologias:** Python, CustomTkinter, scikit-learn (TF-IDF + regressão logística).
+  - **[Ver Repositório](https://github.com/LuineDEV/TCC)**
 </details>
 
 <details>
-  <summary><strong>🎮 Central Gamer - Hub Desktop (Python, Eel, MySQL)</strong></summary>
-  
-  - **Descrição:** Uma aplicação desktop multiplataforma que funciona como um hub completo para gamers. O projeto demonstra a criação de aplicações nativas usando tecnologias web (HTML, JS, CSS) orquestradas pelo Python via biblioteca Eel.
-  - **Funcionalidades:** Autenticação, personalização de temas, rastreamento de streamers da Twitch em tempo real, biblioteca de jogos pessoal com CRUD e bloco de notas.
-  - **Tecnologias:** Python, Eel, HTML5, CSS3, JavaScript, MySQL, PyInstaller.
-  - **[Ver Repositório](https://github.com/LuineDEV/central-gamer-desktop)**
+  <summary><strong>🧠 Classificador de Emails Inteligente - (Python, AI)</strong></summary>
+
+  - **Descrição:** Solução desenvolvida para um desafio técnico. Aplicação que utiliza Inteligência Artificial para analisar o conteúdo de e-mails e classificá-los automaticamente como "Produtivo" ou "Improdutivo", além de sugerir ações baseadas no contexto.
+  - **Destaque:** Uso de IA para processamento de linguagem natural e automação de triagem.
+  - **Tecnologias:** Python, Flask, API do Groq (Llama 3.1), pdfplumber.
+  - **[Ver Repositório](https://github.com/LuineDEV/DesafioAutoU)**
 </details>
 
 <details>
@@ -47,6 +55,15 @@ Atualmente, estou expandindo meus horizontes explorando a integração de **Inte
 </details>
 
 <details>
+  <summary><strong>🎮 Central Gamer - Hub Desktop (Python, Eel, MySQL)</strong></summary>
+
+  - **Descrição:** Uma aplicação desktop multiplataforma que funciona como um hub completo para gamers. O projeto demonstra a criação de aplicações nativas usando tecnologias web (HTML, JS, CSS) orquestradas pelo Python via biblioteca Eel.
+  - **Funcionalidades:** Autenticação, personalização de temas, rastreamento de streamers da Twitch em tempo real, biblioteca de jogos pessoal com CRUD e bloco de notas.
+  - **Tecnologias:** Python, Eel, HTML5, CSS3, JavaScript, MySQL, PyInstaller.
+  - **[Ver Repositório](https://github.com/LuineDEV/central-gamer-desktop)**
+</details>
+
+<details>
   <summary><strong>⚖️ Site Institucional de Advocacia (PHP, MySQL)</strong></summary>
 
   - **Descrição:** Site dinâmico com sistema administrativo completo.
@@ -55,6 +72,8 @@ Atualmente, estou expandindo meus horizontes explorando a integração de **Inte
   - **[Ver Repositório](https://github.com/LuineDEV/site-advocacia.php)**
 </details>
 
+> 💼 Os sistemas que desenvolvo no trabalho (Cotação, ReportEX, Vales e Extras) são privados, mas estão descritos no meu [LinkedIn](https://www.linkedin.com/in/luis-felipe-costa-pedro).
+
 ---
 
 ### 💻 Tecnologias & Ferramentas
@@ -62,10 +81,13 @@ Atualmente, estou expandindo meus horizontes explorando a integração de **Inte
 <p align="left">
   <a href="https://www.python.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="45" height="45"/></a>
   <a href="https://fastapi.tiangolo.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="45" height="45"/></a>
-  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="45" height="45"/></a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/></a>
   <a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="45" height="45"/></a>
-  <a href="https://www.java.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original-wordmark.svg" alt="Java" width="45" height="45"/></a>
+  <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="45" height="45"/></a>
+  <a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vitejs/vitejs-original.svg" alt="Vite" width="45" height="45"/></a>
+  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="45" height="45"/></a>
+  <a href="https://www.sqlalchemy.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" width="45" height="45"/></a>
+  <a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="45" height="45"/></a>
+  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="45" height="45"/></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="45" height="45"/></a>
   <a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original-wordmark.svg" alt="Git" width="45" height="45"/></a>
   <a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="45" height="45"/></a>
@@ -75,11 +97,10 @@ Atualmente, estou expandindo meus horizontes explorando a integração de **Inte
 
 ### 🌱 Estudos e Próximos Passos
 
-Estou sempre me desafiando com novas tecnologias. Meus focos de estudo atuais são:
-
-- **Sistemas Embarcados & IoT:** Desenvolvimento de projetos com ESP32 e C++ (Ex: Projeto de acessibilidade com bengala inteligente).
-- **Compiladores:** Aprofundamento em análise léxica e sintática (Flex/Bison) para entender a engenharia por trás das linguagens.
-- **DevOps & Cloud:** Melhorando pipelines de CI/CD e estudando infraestrutura.
+- **IA aplicada:** Integração de modelos de machine learning e LLMs em sistemas reais.
+- **Arquitetura e escalabilidade:** System design, mensageria e observabilidade.
+- **DevOps & Cloud:** Pipelines de CI/CD e infraestrutura.
+- **Sistemas Embarcados & IoT:** Projetos com ESP32 e C++ (ex.: projeto de acessibilidade com bengala inteligente).
 
 ---
 
@@ -95,10 +116,11 @@ Estou sempre me desafiando com novas tecnologias. Meus focos de estudo atuais s�
 
 ### 📫 Entre em Contato
 
-Sinta-se à vontade para explorar meus projetos! Adoraria conectar e discutir oportunidades de estágio ou tecnologia.
+Sinta-se à vontade para explorar meus projetos! Adoro trocar ideia sobre back-end, automação, IA aplicada e novas oportunidades.
 
 -   📧 **Email:** `inlusive22@gmail.com`
 -   🔗 **LinkedIn:** [Luis Felipe Costa Pedro](https://www.linkedin.com/in/luis-felipe-costa-pedro)
+-   🌐 **Portfólio:** [luisfelipe-dev.netlify.app](https://luisfelipe-dev.netlify.app/)
 
 ---
 
